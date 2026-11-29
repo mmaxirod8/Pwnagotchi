@@ -350,6 +350,10 @@ Hasta este punto, cuando conectemos nuestro cable Micro USB a la Raspberry por e
 
 Para ello, en esta seccion, vamos a configurarlo con el objetivo de que realice operaciones de pruebas controladas y seguras (sin importar por donde se alimente, garantizando seguridad).
 
+- A traves de los archivos de configuracion del firmware
+
+- A traves de la interfaz grafica web
+
 <br>
 <br>
 
